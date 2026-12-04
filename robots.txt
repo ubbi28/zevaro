@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zaryan408.github.io/ZEVARO-STUDIO.PK/sitemap.xml
